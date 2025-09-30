@@ -30,6 +30,6 @@ Settings
 # Technology Stack
 - java
 - Android Studio
--Mysql workbench 
+- Mysql workbench 
 
 
