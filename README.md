@@ -1,4 +1,4 @@
-# Traveling-App
+# Tour Package app
 # Problem Statement
 
 Travelers and students often face difficulties when planning trips in Cambodia because reliable travel information is scattered across websites, social media, or word-of-mouth. Many existing apps focus on international tourism and lack local language support, offline access, or simple features like saving favorite places.
