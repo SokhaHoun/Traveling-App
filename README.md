@@ -19,6 +19,10 @@ Home
 - Highlight featured: select destination, Favorites the destination, booking the tour packages. 
 - View saved places in one section.
   
+Activity
+
+- display history of book.
+  
 Map
 - Show directions.
 
